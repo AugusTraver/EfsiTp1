@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <div class="Ej1">
+        <h2>Formatear nombre</h2>
+
+        <input type="text" id="nombreInput" placeholder="Escribí un nombre">
+        <button onclick="formatearNombre(nombreInput.value)">Formatear</button>
+        <p id="resultado"></p>
+    </div>
+
+    <div class="EJ2">
+        <h2>Contar Letras</h2>
+
+        <input type="text" id="textoInput" placeholder="Escribí algo">
+        <button onclick="ContarLetras(textoInput.value)">Contar Letras</button>
+
+        <p id="resultado2"></p>
+    </div>
+
+    <div class="Ej3">
+        <h2>Número mayor</h2>
+        <input type="number" id="num1" placeholder="Número 1">
+        <input type="number" id="num2" placeholder="Número 2">
+        <input type="number" id="num3" placeholder="Número 3">
+
+        <button onclick="mostrarMaximo(num1.value, num2.value, num3.value)">
+            Calcular máximo
+        </button>
+
+        <p id="resultado3"></p>
+    </div>
+
+    <div class="Ej4">
+        <h2>Validar Password</h2>
+
+        <input type="text" id="passwordInput" placeholder="Escribí tu contraseña">
+        <button onclick="validarPassword(passwordInput.value)">Validar</button>
+        <p id="resultado"></p>
+    </div>
+
+
+    <script src="sandbox.js"></script>
+
+    <div class="Ej5">
+        <h2>Suma de array</h2>
+
+        <input type="text" id="arrayInput" placeholder="Ej: 4,3,2,5,6 (separar con comas)">
+        <button onclick="sumarArray(arrayInput.value)">Sumar</button>
+
+        <p id="resultado5"></p>
+    </div>
+
+
+    <div class="Ej6">
+        <h2>Número mayor de un array</h2>
+
+        <input type="text" id="arrayInput" placeholder="Ej: 4,7,1,20,3">
+
+        <button onclick="mayorNumero()">Buscar mayor</button>
+
+        <p id="resultado6"></p>
+    </div>
+
+
+    <script src="Tp1.js"></script>
