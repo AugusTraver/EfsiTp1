@@ -80,6 +80,12 @@ console.log(texto);
     return document.getElementById("resultado6").textContent =
         "El número mayor es: " + mayor;
 }
+function filtrarPares(array)
+{
+    const numeros = array.split(",").map(Number);
+    const pares = numeros.filter(n => n % 2 === 0);
+   return document.getElementById("resultado7").textContent = "Números pares: " + pares.join(", ");
+}
 
 function validarPassword(password) 
 {
