@@ -32,22 +32,23 @@
         <p id="resultado3"></p>
     </div>
 
+
+
     <div class="Ej4">
         <h2>Validar Password</h2>
 
         <input type="text" id="passwordInput" placeholder="Escribí tu contraseña">
         <button onclick="validarPassword(passwordInput.value)">Validar</button>
-        <p id="resultado"></p>
+        <p id="resultado4"></p>
     </div>
 
 
-    <script src="sandbox.js"></script>
 
     <div class="Ej5">
         <h2>Suma de array</h2>
 
-        <input type="text" id="arrayInput" placeholder="Ej: 4,3,2,5,6 (separar con comas)">
-        <button onclick="sumarArray(arrayInput.value)">Sumar</button>
+        <input type="text" id="arrayInput5" placeholder="Ej: 4,3,2,5,6 (separar con comas)">
+        <button onclick="sumarArray(arrayInput5.value)">Sumar</button>
 
         <p id="resultado5"></p>
     </div>
@@ -56,22 +57,62 @@
     <div class="Ej6">
         <h2>Número mayor de un array</h2>
 
-        <input type="text" id="arrayInput" placeholder="Ej: 4,7,1,20,3">
+        <input type="text" id="arrayInput6" placeholder="Ej: 4,7,1,20,3">
 
-        <button onclick="mayorNumero()">Buscar mayor</button>
+        <button onclick="mayorNumero(arrayInput6.value)">Buscar mayor</button>
 
         <p id="resultado6"></p>
     </div>
-<div class="Ej7">
-    <h2>Filtrar Pares</h2>
+    <div class="Ej7">
+        <h2>Filtrar Pares</h2>
+        <input type="text" id="arrayInput7" placeholder="Ej: 4,7,1,20,3">
 
-    <input type="text" id="arrayInput" placeholder="Ej: 4,7,1,20,3">
-    
-    <button onclick="filtrarPares(document.getElementById('arrayInput').value)">
-        Filtrar pares
-    </button>
+        <button onclick="filtrarPares(arrayInput7.value)">
+            Filtrar pares
+        </button>
 
-    <p id="resultado7"></p>
-</div>
+        <p id="resultado7"></p>
+    </div>
+    <div class="Ej8">
+        <h2>Descripción de usuario</h2>
 
+        <button onclick="descripcionUsuario()">Mostrar descripción</button>
+
+        <p id="resultado8"></p>
+    </div>
+    <div class="Ej9">
+        <h2>Activar usuario</h2>
+
+        <button onclick="activarUsuario()">Activar</button>
+
+        <p id="resultado9"></p>
+    </div>
+    <div class="Ej10">
+        <h2>Precio total</h2>
+
+        <button onclick="precioTotal()">Calcular total</button>
+
+        <p id="resultado10"></p>
+    </div>
+    <div class="Ej11">
+        <h2>Map - obtener nombres</h2>
+
+        <button onclick="obtenerNombres()">Mostrar nombres</button>
+
+        <p id="resultado11"></p>
+    </div>
+    <div class="Ej12">
+        <h2>Filter - usuarios mayores de edad</h2>
+
+        <button onclick="usuariosMayores()">Mostrar usuarios</button>
+
+        <p id="resultado12"></p>
+    </div>
+    <div class="Ej13">
+        <h2>Reduce - suma de edades</h2>
+
+        <button onclick="sumaEdades()">Calcular suma</button>
+
+        <p id="resultado13"></p>
+    </div>
     <script src="Tp1.js"></script>
