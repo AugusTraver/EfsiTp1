@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html>
 
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
     <div class="Ej1">
         <h2>Formatear nombre</h2>
@@ -115,4 +119,86 @@
 
         <p id="resultado13"></p>
     </div>
-    <script src="Tp1.js"></script>
+
+    <div class="Ej14">
+        <h2>Destructuring</h2>
+
+        <button onclick="usarDestructuring()">Mostrar producto</button>
+
+        <p id="resultado14"></p>
+    </div>
+    <div class="Ej15">
+        <h2>Spread operator</h2>
+
+        <button onclick="usarSpread()">Mostrar producto</button>
+
+        <p id="resultado15"></p>
+    </div>
+    <div class="Ej16">
+        <h2>Buscar producto</h2>
+
+        <input type="text" id="inputProductos" placeholder="Ej: 10,Mouse,25,Teclado">
+        <input type="text" id="inputBuscar" placeholder="Producto a buscar">
+
+        <button onclick="buscarProducto(inputProductos.value, inputBuscar.value)">
+            Buscar
+        </button>
+
+        <p id="resultado16"></p>
+    </div>
+    <div class="Ej17">
+        <h2>Productos caros</h2>
+
+        <input type="text" id="inputProductos17" placeholder="Ej: 10,Mouse,80,Monitor,60,Teclado">
+
+        <button onclick="productosCaros(inputProductos17.value)">
+            Mostrar caros
+        </button>
+
+        <p id="resultado17"></p>
+    </div>
+    <div class="Ej18">
+        <h2>Promedio</h2>
+
+        <input type="text" id="inputPromedio" placeholder="Ej: 10,8,6,9">
+
+        <button onclick="promedio(inputPromedio.value)">
+            Calcular promedio
+        </button>
+
+        <p id="resultado18"></p>
+    </div>
+    <div class="EjFinal">
+        <div class="Ej19">
+            <h2>Simulación API</h2>
+
+            <button onclick="obtenerUsuarios()">
+                Ver usuarios
+            </button>
+
+            <br><br>
+
+            <input type="number" id="idBuscar" placeholder="ID">
+            <button onclick="obtenerUsuarioPorId(idBuscar.value)">
+                Buscar por ID
+            </button>
+
+            <br><br>
+
+            <button onclick="obtenerMayores()">
+                Ver mayores
+            </button>
+
+            <br><br>
+
+            <input type="text" id="nombreNuevo" placeholder="Nombre">
+            <input type="number" id="edadNueva" placeholder="Edad">
+
+            <button onclick="crearUsuario(nombreNuevo.value, edadNueva.value)">
+                Crear usuario
+            </button>
+
+            <p id="resultado19"></p>
+        </div>
+
+        <script src="Tp1.js"></script>

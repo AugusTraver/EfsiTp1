@@ -1,0 +1,95 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    color: #fff;
+    padding: 30px;
+}
+
+/* Grid general */
+body {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Cards (cada ejercicio) */
+div[class^="Ej"] {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+/* Hover */
+div[class^="Ej"]:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+/* Títulos */
+h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #00d4ff;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 10px 0;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+/* Placeholder */
+input::placeholder {
+    color: #ccc;
+}
+
+/* Botones */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #00d4ff, #007cf0);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover botón */
+button:hover {
+    background: linear-gradient(45deg, #007cf0, #00d4ff);
+    transform: scale(1.05);
+}
+
+/* Resultado */
+p {
+    margin-top: 10px;
+    padding: 8px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Responsive (celu) */
+@media (max-width: 600px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+}

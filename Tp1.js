@@ -1,3 +1,9 @@
+let usuarios = [
+    {id:1, nombre:"Ana", edad:20},
+    {id:2, nombre:"Juan", edad:15},
+    {id:3, nombre:"Pedro", edad:30}
+];
+
 const usuario = {
     nombre: "Ana",
     edad: 20,
@@ -194,4 +200,155 @@ function sumaEdades() {
 
     document.getElementById("resultado13").textContent =
         "Suma total de edades: " + total;
+
+}
+function usarDestructuring() {
+
+    const producto = {
+        nombre: "Notebook",
+        precio: 1000
+    };
+
+    const { nombre, precio } = producto;
+
+    document.getElementById("resultado14").textContent =
+        nombre + " cuesta $" + precio;
+}
+function usarSpread() {
+
+    const producto = {
+        nombre: "Notebook",
+        precio: 1000
+    };
+    const nuevoProducto = {
+        ...producto,
+        stock: 5
+    };
+
+    document.getElementById("resultado15").textContent =
+        nuevoProducto.nombre + " cuesta $" + nuevoProducto.precio + " y tiene stock: " + nuevoProducto.stock;
+}
+function buscarProducto(productos, nombre) {
+
+    return productos.find(function(producto) {
+        return producto.nombre == nombre;
+    });
+}
+function buscarProducto(texto, nombreBuscado) {
+
+    let datos = texto.split(",");
+    let productos = [];
+
+    for (let i = 0; i < datos.length; i += 2) {
+
+        productos.push({
+            nombre: datos[i + 1],
+            precio: Number(datos[i])
+        });
+    }
+
+    let resultado = productos.find(function(producto) {
+        return producto.nombre.toLowerCase() === nombreBuscado.toLowerCase();
+    });
+
+    if (resultado) {
+        document.getElementById("resultado16").textContent =
+            resultado.nombre + " cuesta $" + resultado.precio;
+    } else {
+        document.getElementById("resultado16").textContent =
+            "Producto no encontrado";
+    }
+}
+function productosCaros(texto) {
+
+    let datos = texto.split(",");
+    let productos = [];
+
+    for (let i = 0; i < datos.length; i += 2) {
+
+        productos.push({
+            nombre: datos[i + 1],
+            precio: Number(datos[i])
+        });
+    }
+
+    let caros = productos.filter(function(producto) {   
+        return producto.precio > 50;
+    });
+
+    if (caros.length > 0) {
+
+        let resultado = caros.map(function(p) {
+            return p.nombre + " ($" + p.precio + ")";
+        });
+
+        document.getElementById("resultado17").textContent =
+            "Productos caros: " + resultado.join(", ");
+    } else {
+        document.getElementById("resultado17").textContent =
+            "No hay productos caros";
+    }
+}
+function promedio(texto) {
+
+    if (!texto) {
+        return document.getElementById("resultado18").textContent =
+            "No pusiste números";
+    }
+
+    let numeros = texto.split(",").map(Number);
+
+    let suma = numeros.reduce(function(acum, num) {
+        return acum + num;
+    }, 0);
+
+    let prom = suma / numeros.length;
+
+    document.getElementById("resultado18").textContent =
+        "El promedio es: " + prom;
+}   
+function obtenerUsuarios() {
+
+    let texto = usuarios.map(u =>
+        u.id + " - " + u.nombre + " (" + u.edad + ")"
+    );
+
+    document.getElementById("resultado19").textContent =
+        texto.join(" | ");
+} 
+function obtenerUsuarioPorId(id) {
+
+    let usuario = usuarios.find(u => u.id == id);
+
+    if (usuario) {
+        document.getElementById("resultado19").textContent =
+            usuario.nombre + " (" + usuario.edad + ")";
+    } else {
+        document.getElementById("resultado19").textContent =
+            "No encontrado";
+    }
+}
+function obtenerMayores() {
+
+    let mayores = usuarios.filter(u => u.edad >= 18);
+
+    let texto = mayores.map(u =>
+        u.nombre + " (" + u.edad + ")"
+    );
+
+    document.getElementById("resultado19").textContent =
+        texto.join(", ");
+}
+function crearUsuario(nombre, edad) {
+
+    let nuevo = {
+        id: usuarios.length + 1,
+        nombre: nombre,
+        edad: Number(edad)
+    };
+
+    usuarios.push(nuevo);
+
+    document.getElementById("resultado19").textContent =
+        "Usuario creado: " + nombre;
 }
